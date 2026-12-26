@@ -1,129 +1,49 @@
 # IndieConnect Game Jam
 
-This repository contains the development of a game created during the **IndieConnect Game Jam**. The project showcases rapid game prototyping, gameplay programming, teamwork, and creative problem-solving under strict development deadlines using Unity and C#.
+> An endless driving game made for the IndieConnect Game Jam: steer, dodge rockets and stay ahead of the police.
 
----
+The car drives forward along a road that is generated as you go. Avoid obstacles and rockets for as long as possible.
 
-# About
+## Features
 
-The purpose of this repository is to document the development of a game created during the IndieConnect Game Jam. It demonstrates the process of designing, implementing, and delivering a playable game within a limited timeframe while following efficient game development workflows.
+- Endless road built from pooled platform pieces
+- Police cars that follow behind and rockets that explode
+- Drift particles, engine audio and camera shake
+- Intro video, garage menu, loading screen and game-over screen
+- Saved music and effects volume
 
-This repository serves as both a learning resource and a portfolio project, highlighting practical experience in game design, gameplay programming, and collaborative development.
+## Controls
 
----
+| Action | Input |
+| --- | --- |
+| Steer | A / D |
+| Settings / back | Esc |
 
-# Technologies
+## Files
 
-* Unity
-* C#
-* Visual Studio / Visual Studio Code
-* Git
-* GitHub
+- `Assets/Scripts/Car/` - car controllers, camera and audio
+- `Assets/Scripts/PlatformSpawner.cs` - endless road generation
+- `Assets/Scripts/PoliceCars.cs`, `Assets/Scripts/Rocket.cs` - threats
+- `Assets/Scripts/IntroManager.cs`, `Assets/Scripts/LoadingScreen.cs`, `Assets/Scripts/SceneLoader.cs`, `Assets/Scripts/GameOver.cs` - scene flow
+- `Assets/Scripts/UI/UiManager.cs` - menu and settings
+- `Assets/Scenes/` - Intro, Garage, Loading, Game, DualPlay and GameOver
+- `Sprites/`, `Test-Unity-Assets/` - extra art and test assets
 
----
-
-# Repository Structure
-
-```text
-IndieConnectGameJam/
-│
-├── Assets/
-├── Packages/
-├── ProjectSettings/
-├── Documentation/
-└── README.md
-```
-
-> The directory structure may evolve as additional improvements and documentation are added.
-
----
-
-# Getting Started
-
-## Prerequisites
-
-* Unity Hub
-* Appropriate Unity Editor version (refer to the project settings)
-* Visual Studio 2022 or Visual Studio Code
-
-## Installation
-
-Clone the repository:
+## Getting started
 
 ```bash
 git clone https://github.com/DURKESH-KUMAR/IndieConnectGameJam.git
+cd IndieConnectGameJam
 ```
 
-Open Unity Hub, add the cloned project, and open it using the required Unity Editor version.
+1. Install Unity **6000.4.7f1** through Unity Hub.
+2. In Unity Hub choose **Add project from disk** and select the project folder.
+3. Open `Assets/Scenes/Intro.unity` and press **Play**.
 
----
+## License
 
-# Repository Contents
+Shared for educational and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
 
-The repository may include:
+## Author
 
-* Core gameplay mechanics
-* Player movement and controls
-* Interactive game systems
-* User Interface implementation
-* Physics and collision systems
-* Scene management
-* Audio integration
-* Gameplay optimization
-* Game Jam assets and prototypes
-* Documentation and development notes
-
----
-
-# Objectives
-
-The primary objectives of this repository are to:
-
-* Develop a complete game within a limited timeframe.
-* Apply Unity game development best practices.
-* Implement gameplay systems using C#.
-* Strengthen rapid prototyping and problem-solving skills.
-* Improve collaboration and project organization during a Game Jam.
-* Build a portfolio project demonstrating practical game development experience.
-
----
-
-# Screenshots
-
-Gameplay screenshots and demonstrations can be added to this section as development progresses.
-
-Example:
-
-```text
-docs/images/main-menu.png
-docs/images/gameplay.png
-docs/images/demo.gif
-```
-
----
-
-# Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push the branch.
-5. Submit a Pull Request.
-
----
-
-# License
-
-This repository is intended for educational and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
-
----
-
-# Author
-
-**Durkesh Kumar S**
-
-GitHub: https://github.com/DURKESH-KUMAR
-
-LinkedIn: https://www.linkedin.com/in/durkeshkumar
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
